@@ -1,14 +1,62 @@
 # AgentForge Universal AGENTS
 
-A compact, reusable operating guide for AI coding agents. The root [`AGENTS.md`](AGENTS.md) contains operating rules and navigation guidance; it is not a project's functional specification.
+Reusable operating instructions for AI coding agents.
 
-## Use
+| Canonical template | Destination and purpose |
+| --- | --- |
+| [Project instructions](AGENTS.md) | The project's root `AGENTS.md`. Adapt engineering, architecture, development, documentation, validation, and maintenance policies to the project. This is the default adoption mode. |
+| [Global Codex instructions](templates/codex/AGENTS.global.md) | `AGENTS.md` under `CODEX_HOME` (defaults to `~/.codex/AGENTS.md`). Covers general agent behavior, quality, autonomy, efficient execution, and communication across projects. Install only on explicit request. |
 
-Copy `AGENTS.md` into a project's root and keep the [GitHub Free resource policy](docs/ai/GITHUB-FREE.md) at the linked path when using GitHub. Adapt the template's entry points, documentation links, and validation guidance to the project. Keep requirements and acceptance criteria in focused functional specifications, with detailed architecture and test evidence in their own documents when needed. For a substantial project, keep an index that points to those authoritative documents. Keep `AGENTS.md` concise and link to relevant context.
+Personalize the global copy before installation. Keep it written in English and apply response-language preferences and any other user-specific settings only to that copy. Keep the two templates separate.
 
-When adapting the template, avoid creating unconditional obligations to update changelogs, milestones, test reports, or handoffs after every commit. Update only authoritative documents actually affected by a change, respecting the project's own release policy. Keep one source of truth per durable fact, and store unique historical or manual-test evidence separately from short operational summaries. This guidance does not replace required security, compliance, or recovery records.
+## Quick Start
 
-This repository's document roles and file locations are summarized in [`docs/ai/INDEX.md`](docs/ai/INDEX.md). See [version](VERSION), [changelog](CHANGELOG.md), and the [MIT license](LICENSE).
+Paste this prompt into your agent session.
+
+```text
+Use AgentForge as the reference for agent instructions:
+
+https://github.com/ossacolsale/AgentForge-Universal-AGENTS.md
+
+Inspect its README, canonical templates, and relevant supporting documentation.
+
+### Default mode: project instructions
+
+Unless I explicitly request global Codex configuration:
+
+- Use AgentForge's root AGENTS.md as the canonical project template.
+- Create or update this project's AGENTS.md, adapting it to its actual architecture, technology stack, conventions, requirements, build commands, testing strategy, security constraints, documentation, and release policies.
+- Preserve applicable AgentForge principles without introducing unnecessary bureaucracy, speculative architecture, redundant documentation, or unverified assumptions.
+- Keep project instructions concise and delegate detailed information to authoritative project documentation where appropriate.
+- Do not import or merge `templates/codex/AGENTS.global.md`.
+- Do not modify my global agent configuration.
+
+### Optional mode: global Codex instructions
+
+Only if I explicitly request global Codex configuration:
+
+- Use `templates/codex/AGENTS.global.md` as the canonical source.
+- Determine my preferred default response language from explicit instructions or established preferences.
+- If no preference is known, ask whether I prefer a fixed response language or automatic adaptation to each request.
+- Keep the instructions written in English while personalizing the response language and other explicitly requested user-specific settings.
+- Inspect existing global instructions and preserve compatible preferences and local integrations.
+- Identify conflicting instructions and request clarification when necessary rather than silently discarding them.
+- Back up existing instructions before modifying them.
+- Install the personalized copy under CODEX_HOME, defaulting to `~/.codex/AGENTS.md`.
+- Do not modify AgentForge's canonical template, project instructions, hooks, sandbox settings, or unrelated configuration.
+
+If I explicitly request both modes, perform them independently without merging their respective instruction files.
+
+### General requirements
+
+- Prioritize correctness, security, reliability, and maintainability over token savings.
+- Preserve necessary reasoning, exploration, testing, and verification.
+- Avoid arbitrary operational limits and mandatory third-party tools.
+- Treat authoritative source material as the source of truth.
+- Report changes, personalization decisions, validation results, and remaining blockers in my preferred language, or in the language of my request if no preference is established.
+```
+
+When adopting the project template for GitHub, keep the [GitHub Free resource policy](docs/ai/GITHUB-FREE.md) at the linked path. See the [documentation index](docs/ai/INDEX.md), [version](VERSION), [changelog](CHANGELOG.md), and [MIT license](LICENSE).
 
 ## Validate this repository
 

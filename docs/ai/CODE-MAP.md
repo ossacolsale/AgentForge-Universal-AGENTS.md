@@ -8,6 +8,8 @@ README.md
 CHANGELOG.md
 VERSION
 LICENSE
+templates/codex/
+  AGENTS.global.md
 docs/ai/
   GITHUB-FREE.md
   INDEX.md

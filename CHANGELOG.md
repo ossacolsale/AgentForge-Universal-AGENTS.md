@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Added
+- Added a standalone global Codex template and a unified adoption prompt, with project instructions as the default.
+
 ### Changed
 - Refined the operating contract with explicit priorities, cohesive minimal code, present-need design decisions, efficient context use, risk-proportionate validation, and completion criteria.
 - Clarified selective documentation updates and evidence retention; added non-blocking documentation-size advisories and tests.

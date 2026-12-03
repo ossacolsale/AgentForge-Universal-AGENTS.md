@@ -8,6 +8,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = (
     "AGENTS.md",
+    "templates/codex/AGENTS.global.md",
     "README.md",
     "CHANGELOG.md",
     "VERSION",
